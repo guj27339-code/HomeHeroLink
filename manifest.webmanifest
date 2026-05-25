@@ -1,0 +1,15 @@
+{
+  "name": "HomeHero",
+  "short_name": "HomeHero",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0f8f96",
+  "icons": [
+    {
+      "src": "assets/img/icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
